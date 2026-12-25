@@ -2,7 +2,7 @@
 # digest together once a release is 14 days old.
 
 # Stage 1: Build Vue frontend
-FROM node:22.23.3-alpine3.24@sha256:0a7108bf6c7bf5de370ffb1a3ed6be93d405b43ff159f681a8d18c0e2bc2e402 AS frontend-builder
+FROM node:22.24.0-alpine3.24@sha256:c61d3350ca158f233d0089b94230c2225bbad04cf25d7c7b9f7dd1a113ff8a75 AS frontend-builder
 WORKDIR /app
 COPY frontend/package*.json .
 RUN npm ci --silent
